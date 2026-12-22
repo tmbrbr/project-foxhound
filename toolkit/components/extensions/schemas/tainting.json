@@ -1,22 +1,7 @@
 [
   {
-    "namespace": "manifest",
-    "types": [
-      {
-        "$extend": "PermissionPrivileged",
-        "choices": [
-          {
-            "type": "string",
-            "enum": ["tainting"]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "namespace": "tainting",
-    "description": "Foxhound Taint Export Extension. Restricted to privileged webextensions.",
-    "permissions": ["tainting"],
+    "description": "Foxhound Taint Export Extension.",
     "allowedContexts": ["content", "devtools"],
     "defaultContexts": ["content", "devtools"],
     "functions": [

@@ -24,7 +24,6 @@
 
   "permissions": [
     "<all_urls>",
-    "webRequest",
-    "tainting"
+    "webRequest"
   ]
 }
